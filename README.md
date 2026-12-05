@@ -20,7 +20,7 @@ I graduated from **École Polytechnique de Sousse** (2026) and hold a **Master's
 I like security work that goes all the way: not just finding the problem, but qualifying it, fixing it, validating the fix, and writing it down so the next person can understand it.
 
 - 🔍 **My focus:** SOC operations, incident response, security auditing
-- 🧩 **What I build:** monitoring platforms, SOAR automations, ML-based alert scoring
+- 🧩 **What I build:** monitoring platforms, SOAR automations, ML-based alert scoring, and web applications (Laravel, Symfony)
 - 🌱 **Always learning:** threat intelligence, detection engineering, MITRE ATT&CK
 - 🏕️ **Outside of tech:** Securinets Club (workshops & CTFs), Tunisian Scouts / Scouts Without Borders
 - 🗣️ **I speak:** Arabic (native), French (fluent), English (fluent)
@@ -74,17 +74,23 @@ SOC lab (Zabbix, Grafana, Graylog, TheHive) · AES/RSA, Autopsy forensics and LS
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-C8102E?style=flat)
 ![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat&logo=owasp&logoColor=white)
 
-**Automation, AI & development**<br>
+**Automation, AI & scripting**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+
+**Web development**<br>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![Symfony](https://img.shields.io/badge/Symfony_6-000000?style=flat&logo=symfony&logoColor=white)
 
 **Systems, networks & cloud**<br>
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
