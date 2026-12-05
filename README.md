@@ -38,8 +38,9 @@ My path has been varied on purpose: IT support, telecom networks, embedded syste
 | 🔐 **Application security** | Authentication audit (OWASP A07) with Burp Suite: attacks and validated countermeasures · AES/RSA cryptography · Autopsy forensics · LSTM intrusion detection |
 | 🌐 **Networks & systems** | Active Directory with Fortinet SSO · VM pentesting · VoIP with Asterisk · firewall and IDS/IPS deployment |
 | 🌍 **Web development** | Web applications with HTML, CSS, JavaScript, PHP, Laravel and Symfony 6 |
-| 🔌 **IoT & embedded** | Connected glasses prototype for visually impaired people · Arduino mini smart-home |
-
+**IoT & embedded**<br>
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
 > 📂 Code and write-ups are being added step by step. Check the pinned repositories.
 
 ---
